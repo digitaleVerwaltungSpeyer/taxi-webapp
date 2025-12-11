@@ -1,0 +1,35 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+
+# IntelliJ
+.idea/
+*.iml
+
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+.packages
+pubspec.lock
+
+# Environment variables
+.env
+
+# Project specific from git status
+node_modules/
+temp_backup/
+public/
+.firebase/
+
+# Secrets
+serviceAccountKey.json
+firebase-debug.log

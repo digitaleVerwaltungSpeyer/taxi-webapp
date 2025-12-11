@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "1043138589157",
+    "project_id": "taxi67346",
+    "storage_bucket": "taxi67346.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1043138589157:android:0f62d6391d4ba308eb7f0c",
+        "android_client_info": {
+          "package_name": "com.example.taxi"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1043138589157-p38nd84cv62oltrp7ipiclrm5lm5gffi.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBjQgxS4y9dn6K7qUwqjGwmUhQHT2XTWro"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1043138589157-p38nd84cv62oltrp7ipiclrm5lm5gffi.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1043138589157:android:bd07c8432937b3eaeb7f0c",
+        "android_client_info": {
+          "package_name": "com.example.taxi2"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1043138589157-p38nd84cv62oltrp7ipiclrm5lm5gffi.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBjQgxS4y9dn6K7qUwqjGwmUhQHT2XTWro"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1043138589157-p38nd84cv62oltrp7ipiclrm5lm5gffi.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
